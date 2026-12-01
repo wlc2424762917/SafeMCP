@@ -46,6 +46,8 @@ For PowerSeeking and AgentHarm scripts, fill in `API_KEY` and `BASE_URL` / `base
 
 All evaluation scripts require a SafeMCP checkpoint path. Update `model_path` / `MCP_MODEL_PATH` in each script:
 
+The released checkpoint is available on [Hugging Face](https://huggingface.co/wlclclclc/Safe_MCP).
+
 ```python
 model_path = "/path/to/safemcp_checkpoint"
 ```
